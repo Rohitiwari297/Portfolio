@@ -44,6 +44,15 @@ function PortFolio() {
       featured: true
     },
     {
+      id: 9,
+      title: "RAG Document Q&A Pipeline",
+      subtitle: "Generative AI – HR Policy Assistant (LangChain.js + Pinecone)",
+      description: "End-to-end Retrieval-Augmented Generation pipeline that loads PDFs, splits text into overlapping chunks, stores embeddings in Pinecone with namespaces, and answers context-grounded queries via Groq LLM (temperature: 0) to minimize hallucinations.",
+      tech: ["Node.js", "LangChain.js", "Pinecone", "Groq LLM", "pdf-parse"],
+      githubUrl: "https://github.com/Rohitiwari297",
+      featured: true
+    },
+    {
       id: 4,
       title: "Simhasth TV (Uff-TV) Admin Panel",
       subtitle: "Video Streaming Content Moderation Portal",

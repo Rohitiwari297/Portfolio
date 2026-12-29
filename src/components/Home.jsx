@@ -35,9 +35,9 @@ function Home() {
                 strings={[
                   "Full Stack Development",
                   "React.js & Next.js",
-                  "AWS EC2 & Web Hosting",
-                  "AI Tools (ChatGPT, Claude)",
+                  "Generative AI & RAG (LangChain.js)",
                   "Node.js & Redis Caching",
+                  "AWS EC2 & Web Hosting",
                   "Nginx Reverse Proxy & Deployments"
                 ]}
                 typeSpeed={50}

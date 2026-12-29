@@ -63,12 +63,17 @@ const SKILL_GROUPS = [
     items: ["MongoDB", "Mongoose", "SQL / MySQL"],
   },
   {
-    title: "AI Tools & Generative AI",
+    title: "Generative AI & LLM Integration",
     icon: <FaRobot />,
     items: [
-      "ChatGPT",
-      "Claude AI",
-      "Generative AI (Prompt Engineering, Code Refactoring, Debugging & Workflow Optimization)",
+      "LangChain.js",
+      "RAG (Retrieval-Augmented Generation)",
+      "Pinecone (Vector DB)",
+      "Groq LLM Integration",
+      "Embeddings & Similarity Search",
+      "Prompt Engineering",
+      "Streaming Responses",
+      "ChatGPT & Claude AI",
     ],
   },
   {

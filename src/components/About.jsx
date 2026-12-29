@@ -16,7 +16,7 @@ import {
 /* ---------- Content (mirrors the resume) ---------- */
 
 const SUMMARY =
-  "Full Stack Developer specializing in JavaScript (ES6+), TypeScript, React.js, Next.js, Node.js, and Express.js with MongoDB and SQL databases. Experienced in building low-latency RESTful APIs, implementing Redis caching and Nginx load balancing, and deploying scalable applications across AWS EC2, Linux VPS, and cPanel environments. Leverages AI tools and CI/CD best practices to accelerate feature delivery, optimize performance, and solve complex engineering problems in fast-paced, dynamic team environments.";
+  "Full Stack Developer specializing in JavaScript (ES6+), TypeScript, React.js, Next.js, Node.js, and Express.js with MongoDB and SQL databases. Experienced in building low-latency RESTful APIs, implementing Redis caching and Nginx load balancing, and deploying scalable applications across AWS EC2, Linux VPS, and cPanel environments. Hands-on with Generative AI integrations—building RAG pipelines using LangChain.js, Pinecone, and Groq LLMs—alongside CI/CD best practices to accelerate feature delivery, optimize performance, and solve complex engineering problems in fast-paced, dynamic team environments.";
 
 const GH = "https://github.com/Rohitiwari297";
 
@@ -82,6 +82,20 @@ const PROJECTS = [
     points: [
       "Architected scalable backend microservices for matrimonial user onboarding, profile matching, search filters, and chat APIs.",
       "Integrated JWT authentication, Redis caching, rate-limiting, and deployed Node.js backend on AWS EC2 / VPS cloud environment.",
+    ],
+  },
+];
+
+const AI_PROJECTS = [
+  {
+    title: "RAG Document Q&A Pipeline (HR Policy Assistant)",
+    sub: "Personal GenAI Project",
+    repo: `${GH}`,
+    stack: ["Node.js", "LangChain.js", "Pinecone", "Groq LLM", "pdf-parse", "Embeddings"],
+    points: [
+      "Built an end-to-end Retrieval-Augmented Generation (RAG) ingestion pipeline using PDFLoader and RecursiveCharacterTextSplitter (500-char chunks, 100-char overlap) to index PDF documents into Pinecone vector storage with namespaces.",
+      "Implemented top-k similarity search (k=3) and context-grounded prompting with ChatGroq (temperature: 0) to minimize hallucinations and deliver accurate document-based answers.",
+      "Designed modular Node.js services separating vector database management, ingestion, retrieval, and LLM invocation for clean API extension.",
     ],
   },
 ];
@@ -244,6 +258,34 @@ function About() {
                 <li>Troubleshot and debugged front-end web application issues, improving UI responsiveness and user productivity by 35%.</li>
               </ul>
             </div>
+          </div>
+        </Section>
+
+        {/* GENERATIVE AI PROJECTS */}
+        <Section icon={<FaStar />} title="Generative AI Projects">
+          <div className="space-y-5">
+            {AI_PROJECTS.map((p) => (
+              <div key={p.title} className="border-l-2 border-orange-500/40 pl-4 space-y-2.5">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h4 className="text-base font-bold text-gray-100">
+                    {p.title}
+                    <span className="text-gray-400 font-medium"> – {p.sub}</span>
+                  </h4>
+                  {p.repo && (
+                    <LinkPill href={p.repo}>
+                      <FaGithub /><span>GitHub</span>
+                    </LinkPill>
+                  )}
+                </div>
+                <div className="flex flex-wrap gap-1.5 items-center">
+                  <span className="text-[11px] font-mono text-gray-500 mr-1">Tech Stack:</span>
+                  {p.stack.map((t) => <Chip key={t}>{t}</Chip>)}
+                </div>
+                <ul className="text-xs sm:text-sm text-gray-300 space-y-1.5 list-disc list-outside pl-5 marker:text-orange-500">
+                  {p.points.map((pt) => <li key={pt}>{pt}</li>)}
+                </ul>
+              </div>
+            ))}
           </div>
         </Section>
 
