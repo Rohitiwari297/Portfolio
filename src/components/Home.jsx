@@ -17,7 +17,7 @@ function Home() {
           {/* Status Badge */}
           <div className="inline-flex items-center space-x-2.5 px-3.5 py-1.5 rounded-full bg-orange-500/10 border border-orange-500/40 text-orange-500 text-xs font-semibold uppercase tracking-wider mx-auto md:mx-0 w-fit backdrop-blur-md">
             <span className="h-2 w-2 rounded-full bg-orange-500 animate-ping"></span>
-            <span>Available for Full-Stack & Backend Roles</span>
+            <span>Available for Full-Stack, Backend &amp; GenAI Roles</span>
           </div>
 
           {/* Heading */}
@@ -49,7 +49,7 @@ function Home() {
 
           {/* Bio Description */}
           <p className="text-gray-300 text-sm md:text-base leading-relaxed max-w-2xl">
-            <span className="text-orange-500 font-semibold">Full Stack Developer</span> with ~2 years of experience building production apps on the <span className="text-orange-500 font-medium">MERN stack with TypeScript</span>. I design secure REST APIs (<span className="text-orange-500 font-medium">RBAC, OTP, JWT</span>), speed them up with <span className="text-orange-500 font-medium">Redis and Nginx</span>, and deploy on <span className="text-orange-500 font-medium">AWS EC2 and Linux VPS</span>. My work spans multi-vendor e-commerce, ERP, travel booking, LMS and matrimonial platforms.
+            <span className="text-orange-500 font-semibold">Full Stack Developer</span> with ~2 years of experience building production apps on the <span className="text-orange-500 font-medium">MERN stack with TypeScript</span>. I design secure REST APIs (<span className="text-orange-500 font-medium">RBAC, OTP, JWT</span>), speed them up with <span className="text-orange-500 font-medium">Redis and Nginx</span>, deploy on <span className="text-orange-500 font-medium">AWS EC2 and Linux VPS</span>, and build <span className="text-orange-500 font-medium">Generative AI &amp; RAG pipelines</span> using <span className="text-orange-500 font-medium">LangChain.js, Pinecone &amp; Groq LLMs</span>. My work spans ERP, multi-vendor e-commerce, travel booking, LMS, matrimonial and AI Q&amp;A systems.
           </p>
 
           {/* Quick Stats Grid */}
@@ -163,7 +163,7 @@ function Home() {
                   </span>
                 </div>
                 <p className="text-[11px] font-mono text-gray-300 truncate">
-                  Full Stack & Backend Engineer
+                  Full Stack &amp; GenAI Developer
                 </p>
               </div>
 
@@ -172,7 +172,7 @@ function Home() {
             {/* Top Floating Badge */}
             <div className="absolute -top-3 -right-2 sm:-right-4 bg-[#161616]/95 backdrop-blur-md border border-orange-500/30 rounded-xl px-3.5 py-1.5 text-[11px] font-mono text-orange-400 shadow-xl flex items-center space-x-1.5 z-10 animate-bounce">
               <FaTerminal className="text-orange-500" />
-              <span>TS | Redis | Nginx</span>
+              <span>TS | Redis | RAG | LangChain</span>
             </div>
 
           </div>

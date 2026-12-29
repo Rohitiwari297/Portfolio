@@ -23,6 +23,18 @@ const GH = "https://github.com/Rohitiwari297";
 const PROJECTS = [
   {
     no: 1,
+    title: "ERP System (Branch-Wise Management)",
+    sub: "Multi-branch enterprise backend",
+    live: "https://api.shantielectricals.tech/login",
+    repo: `${GH}/ERP_SYSTEM_BRANCH_WISE`,
+    stack: ["JavaScript", "TypeScript", "Node.js", "Express.js", "Redis", "MongoDB", "RESTful APIs"],
+    points: [
+      "Architected and implemented enterprise resource management backend APIs using Node.js, Express, and MongoDB.",
+      "Designed multi-branch data isolation, inventory tracking, role-based access, and financial reporting RESTful services.",
+    ],
+  },
+  {
+    no: 2,
     title: "Multi-Vendor Grocery Platform",
     sub: "Palace of Flavours (Frontend & Backend)",
     live: "https://palaceofflavours.com.au/",
@@ -33,18 +45,6 @@ const PROJECTS = [
       "Built RESTful APIs and integrated MongoDB database services with role-based access control, OTP authentication, and HTTP-only JWT cookies.",
       "Configured server environments and hosted application services on AWS EC2 instances using Nginx reverse proxying and PM2.",
       "Implemented Redis rate-limiting and Nginx reverse proxying to troubleshoot latency and optimize web application performance.",
-    ],
-  },
-  {
-    no: 2,
-    title: "ERP System (Branch-Wise Management)",
-    sub: "Multi-branch enterprise backend",
-    live: "https://api.shantielectricals.tech/login",
-    repo: `${GH}/ERP_SYSTEM_BRANCH_WISE`,
-    stack: ["JavaScript", "TypeScript", "Node.js", "Express.js", "Redis", "MongoDB", "RESTful APIs"],
-    points: [
-      "Architected and implemented enterprise resource management backend APIs using Node.js, Express, and MongoDB.",
-      "Designed multi-branch data isolation, inventory tracking, role-based access, and financial reporting RESTful services.",
     ],
   },
   {

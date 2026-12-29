@@ -4,16 +4,6 @@ import { FaExternalLinkAlt, FaGithub, FaFolderOpen } from "react-icons/fa";
 function PortFolio() {
   const projects = [
     {
-      id: 1,
-      title: "TaazaIt – Multi-Vendor Grocery Platform",
-      subtitle: "Full-Stack Grocery E-Commerce Engine (Frontend & Backend)",
-      description: "Scalable multi-vendor grocery application featuring customer/vendor/admin role-based authorization, OTP auth, HTTP-only JWT cookies, Redis rate-limiting, and Nginx load balancing.",
-      tech: ["React.js", "Node.js", "Express", "Redis", "Nginx", "MongoDB"],
-      liveUrl: "https://taazait.com/",
-      githubUrl: "https://github.com/Rohitiwari297/backend-node-grocery-api",
-      featured: true
-    },
-    {
       id: 2,
       title: "ERP System (Branch-Wise Management)",
       subtitle: "Multi-Branch Enterprise Resource Backend",
@@ -21,6 +11,16 @@ function PortFolio() {
       tech: ["TypeScript", "Node.js", "Express", "Redis", "MongoDB", "REST APIs"],
       liveUrl: "https://api.shantielectricals.tech/login",
       githubUrl: "https://github.com/Rohitiwari297/ERP_SYSTEM_BRANCH_WISE",
+      featured: true
+    },
+    {
+      id: 1,
+      title: "TaazaIt – Multi-Vendor Grocery Platform",
+      subtitle: "Full-Stack Grocery E-Commerce Engine (Frontend & Backend)",
+      description: "Scalable multi-vendor grocery application featuring customer/vendor/admin role-based authorization, OTP auth, HTTP-only JWT cookies, Redis rate-limiting, and Nginx load balancing.",
+      tech: ["React.js", "Node.js", "Express", "Redis", "Nginx", "MongoDB"],
+      liveUrl: "https://taazait.com/",
+      githubUrl: "https://github.com/Rohitiwari297/backend-node-grocery-api",
       featured: true
     },
     {
